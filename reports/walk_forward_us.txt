@@ -5,25 +5,25 @@
 
   Fönster 1: 2025-02-07 - 2025-06-17 → 2025-06-18 - 2025-10-24
     Bästa parametrar (in-sample):  {'target_profit_pct': 10.0, 'stop_loss_pct': -20.0, 'buy_below_pct': 1.5}
-    In-sample avkastning:          +46.00 %
-    Out-of-sample avkastning:      +9.58 %
+    In-sample avkastning:          +47.44 %
+    Out-of-sample avkastning:      +9.52 %
 
   Fönster 2: 2025-06-18 - 2025-10-24 → 2025-10-27 - 2026-03-06
     Bästa parametrar (in-sample):  {'target_profit_pct': 6.0, 'stop_loss_pct': -20.0, 'buy_below_pct': 1.5}
-    In-sample avkastning:          +11.78 %
-    Out-of-sample avkastning:      +5.60 %
+    In-sample avkastning:          +11.63 %
+    Out-of-sample avkastning:      +5.65 %
 
   Fönster 3: 2025-10-27 - 2026-03-06 → 2026-03-09 - 2026-07-16
     Bästa parametrar (in-sample):  {'target_profit_pct': 10.0, 'stop_loss_pct': -20.0, 'buy_below_pct': 1.5}
-    In-sample avkastning:          +8.85 %
-    Out-of-sample avkastning:      +14.63 %
+    In-sample avkastning:          +8.90 %
+    Out-of-sample avkastning:      +14.57 %
 
   Fönster 4: 2026-03-09 - 2026-07-16 → 2026-07-17 - 2026-11-20
     Bästa parametrar (in-sample):  {'target_profit_pct': 10.0, 'stop_loss_pct': -20.0, 'buy_below_pct': 1.5}
-    In-sample avkastning:          +14.63 %
-    Out-of-sample avkastning:      -0.70 %
+    In-sample avkastning:          +14.57 %
+    Out-of-sample avkastning:      -0.58 %
 
-  Snitt out-of-sample-avkastning: +7.28 %
+  Snitt out-of-sample-avkastning: +7.29 %
 
   Ut-av-provresultat ar den arligaste indikationen pa om parametervalet generaliserar -- men det ar fortfarande bara en handfull fonster, inte en garanti.
 
