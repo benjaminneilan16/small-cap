@@ -1,11 +1,13 @@
 id,ticker,side,limit_price,shares,placed_date,status,filled_date,fill_price,gap_pct,cancel_reason,position_id,adjustments_count,original_limit_price
+228,RTX,buy,198.3135,9.0,2026-12-01,open,,,,,,0,
+227,PANW,buy,387.8016,5.0,2026-12-01,open,,,,,,0,
 226,AMZN,buy,253.0,7.0,2026-11-28,open,,,,,,0,
 225,ISRG,buy,418.0458,4.0,2026-11-27,open,,,,,,0,
 224,ELV,buy,384.7463,5.0,2026-11-27,open,,,,,,0,
 223,VRTX,buy,541.5552,3.0,2026-11-26,filled,2026-11-27,541.5552,7.14,,128,0,
 222,TXN,buy,264.7862,7.0,2026-11-26,open,,,,,,0,
-221,ACN,buy,223.0272,8.0,2026-11-25,open,,,,,,0,
-220,COST,buy,1053.9936,1.0,2026-11-24,open,,,,,,0,
+221,ACN,buy,223.0272,8.0,2026-11-25,cancelled,,,,inte fylld inom 5 dagar,,0,
+220,COST,buy,1053.9936,1.0,2026-11-24,cancelled,,,,inte fylld inom 5 dagar,,0,
 219,TSLA,buy,393.0687,5.0,2026-11-14,filled,2026-11-16,393.0687,4.44,,125,0,
 218,AMD,buy,509.6098,3.0,2026-11-13,filled,2026-11-16,509.6098,1.63,,122,1,561.888
 217,MU,buy,778.848,2.0,2026-11-13,filled,2026-11-16,778.848,8.02,,124,0,
