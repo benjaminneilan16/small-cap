@@ -22,7 +22,7 @@ ALCA  # Alcadon Group
 ALM  # ALM Equity
 ALPCOT-B  # Alpcot Holding
 ALZCUR  # AlzeCure Pharma
-ALZ  # Alzinova
+ANNX  # Annexin Pharmaceuticals
 ARCOMA  # Arcoma
 ARCTIC  # Arctic Blue Beverages
 ARFA  # Arctic Falls
@@ -58,6 +58,7 @@ CANDLE-B  # Candles Scandinavia
 CARE  # Careium
 CASE  # Case Group
 CDON  # CDON
+CEDER  # Cedergrenska
 CI  # Cell Impact
 CRNO-B  # Cereno Scientific
 CHARGE  # ChargePanel
@@ -86,7 +87,6 @@ DMXSE-SDB  # District Metals Corp.
 DIVIO-B  # Divio Technologies
 DLAB  # Dlaboratory Sweden
 DONE  # Done.ai Group
-DOXA  # Doxa
 DRIL  # Drillcon
 ALBERT  # eEducation Albert
 EFFH  # Effnetplattformen Holding
@@ -100,6 +100,7 @@ ENZY  # Enzymatica
 EXPRS2  # ExpreS2ion Biotech Holding
 EXS  # Exsitec Holding
 FERRO  # Ferroamp
+FIRE  # Firefly
 FIRST-B  # First Venture Sweden
 FLEXM  # Flexion Mobile
 FLEXQ  # FlexQube
@@ -120,6 +121,7 @@ GENI  # Generic Sweden
 GENO  # Genovis
 GIG-SDB  # GiG Software
 GIGA  # Gigasun
+GSKR-SDB  # Goldsky Resources
 GOMX  # GomSpace Group
 GBK  # Goodbye Kansas Group
 GRANGX  # Grangex
@@ -132,7 +134,6 @@ HEIM-PREF  # Heimstaden
 HERNO-B  # Hernö Gin
 HEXI  # Hexicon
 HIGHCO-B  # High Coast Distillery
-HILB-B  # Hilbert Group
 ICO  # Iconovo
 IDLDX  # IDL Diagnostics
 IDUN-B  # Idun Industrier
@@ -141,7 +142,6 @@ IMP-A-SDB  # Implantica
 INCOAX  # InCoax Networks
 INIT  # Initiator Pharma
 INTEG-B  # Integrum
-IVACC  # Intervacc
 IRIS  # Irisity
 IZAFE-B  # iZafe Group
 JLT  # JLT Mobile Computers
@@ -165,7 +165,6 @@ LXB  # Luxbright
 LYKO-A  # Lyko Group
 MOBA  # M.O.B.A. Network
 MAGI  # MAG Interactive
-MAGLE  # Magle Chemoswed Holding
 MANTEX  # Mantex
 MAVEN  # Maven Wireless Sweden
 MAXENT-B  # Maximum Entertainment
@@ -180,7 +179,7 @@ MTI  # MTI Investment
 NANEXA  # Nanexa
 NANOC-B  # NanoCap Group
 NANOFS  # Nanoform Finland Oyj
-NAVIGO-STAM  # Navigo Invest
+NAVIGO-PREF  # Navigo Invest
 NEOLA  # Neola Medical
 NEO-B  # Neovici Holding
 NEPA  # Nepa
@@ -197,6 +196,7 @@ NIO  # Nordic Iron Ore
 LEVEL  # Nordic LEVEL Group
 NOTEK  # Norditek Group
 NREST  # Nordrest Holding
+NOSA  # Nosa Plugs
 NYAB  # NYAB
 OBSE  # Observit
 OGUN-B  # Ogunsen
@@ -207,7 +207,7 @@ OPTER  # Opter
 OPTI  # OptiCept Technologies
 ORGC  # OrganoClick
 ORTIN  # Ortelius International
-ORTI-A  # Ortivus
+ORTI-B  # Ortivus
 ORT-B  # Ortoma
 OSSD  # OssDsign
 OXE  # OXE Marine
@@ -237,7 +237,6 @@ SFTR  # Safeture
 SALT-B  # SaltX Technology Holding
 YIELD  # SaveLend Group
 SAXG  # Saxlund Group
-SBOK-B  # ScandBook Holding
 SDOS  # ScandiDos
 SES  # Scandinavian Enviro Systems
 HEART  # Scandinavian Real Heart
@@ -298,5 +297,4 @@ WYLD  # Wyld Networks
 XINT  # Xintela
 XMR  # XMReality
 XPC  # XP Chemistries
-ZAPLOX  # Zaplox
 ZZ-B  # Zinzino

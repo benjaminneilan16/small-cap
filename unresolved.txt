@@ -2,31 +2,33 @@
 # Slå upp tickern manuellt och lägg till i universe.txt om du vill ha med dem.
 
 2cureX
-Annexin Pharmaceuticals
+Alzinova
 Biosergen
 Bonäsudden Holding
-Cedergrenska
+Doxa
 ES Group
-Firefly
-Goldsky Resources
 Gotlandsbolaget
 Guard Therapeutics International
 Heliospectra
+Hilbert Group
 Hultström Group
 I-Tech
 Insplorion
+Intervacc
 Kallebäck Property Invest
 Lifeclean International
 Lyckegård Group
 Lärkberget
+Magle Chemoswed Holding
 Mavshack
 NanoEcho
 Nordnet Bank
-Nosa Plugs
 oodash Group
+ScandBook Holding
 Scandinavian ChemoTech
 Skåne-möllan
 Spotr Group
 Studentbostäder i Norden
 Söder Sportfiske
 Västra Hamnen Corp. Finance
+Zaplox
