@@ -1,33 +1,28 @@
 # Småbolagsrapport — USA Blue chips
 
-*Genererad 2026-12-01 09:42 UTC*
+*Genererad 2026-12-02 16:33 UTC*
 
 ## Portfölj
 
 | | |
 |---|---|
-| Totalt värde | 48,666 $ |
-| Varav kontant | 23,191 $ |
-| Avkastning | -2.67 % |
-| Exponering | 52 % (tak 60 %) |
-| Kapital i vila | 48 % |
-| Öppna positioner | 15 |
-| Referens: äga alla bolag lika mycket | -0.56 % |
+| Totalt värde | 49,019 $ |
+| Varav kontant | 15,874 $ |
+| Avkastning | -1.96 % |
+| Exponering | 68 % (tak 60 %) |
+| Kapital i vila | 32 % |
+| Öppna positioner | 19 |
+| Referens: äga alla bolag lika mycket | +0.13 % |
+
+> ⚠️ Exponeringen (68 %) ligger nära taket (60 %). Få eller inga nya ordrar läggs förrän positioner stängs och frigör kapital.
 
 ## Dagens händelser
 
-**Stängda positioner**
+**Nya positioner**
 
-| Bolag | Anledning | Resultat | Dagar | Max motgång |
+| Bolag | Pris | Antal | Mål | Gap vid fyllnad |
 |---|---|---|---|---|
-| PANW | MAL NATT | +164 $ | 25 | -10.8 % |
-
-**2 nya köpordrar lagda**
-
-| Bolag | Limitpris | Antal |
-|---|---|---|
-| PANW | 387.80 | 5 |
-| RTX | 198.31 | 9 |
+| PANW | 387.80 | 5 | 426.58 | 0.3 % |
 
 ## Resultat hittills
 
@@ -43,11 +38,11 @@
 
 ### Nyckeltal för strategin
 
-**Fyllnadsgrad: 41.4 %** — andelen ordrar som blev affärer. Låg siffra är normalt: *"de flesta ordrar blir aldrig affärer"*.
+**Fyllnadsgrad: 43.5 %** — andelen ordrar som blev affärer. Låg siffra är normalt: *"de flesta ordrar blir aldrig affärer"*.
 
 **Genomsnittlig maximal motgång: -13.1 %** — hur långt ner positionerna gick innan de stängdes. Detta är måttet på adverse selection: blir du systematiskt fylld precis innan det fortsätter ner?
 
-**Genomsnittligt gap vid fyllnad: 1.8 %** — 3 fyllnad(er) hade ett gap över 5 %. Stigande snitt över tid kan betyda att screenern allt oftare fångar fallande knivar snarare än sunda studsar.
+**Genomsnittligt gap vid fyllnad: 1.7 %** — 3 fyllnad(er) hade ett gap över 5 %. Stigande snitt över tid kan betyda att screenern allt oftare fångar fallande knivar snarare än sunda studsar.
 
 **Exit-orsaker:** STOP LOSS (11), MAL NATT (10)
 
@@ -55,36 +50,30 @@
 
 ## Screener
 
-63 av 103 bolag passar kriterierna.
+66 av 103 bolag passar kriterierna.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
-| PANW | 5.36 | 4.0 % | 0.112 | 1,810,628,649 $ | 403.96 | |
-| TSLA | 5.32 | 3.3 % | 0.072 | 19,655,349,205 $ | 413.73 | |
-| ABNB | 5.17 | 2.9 % | 0.036 | 560,523,821 $ | 178.11 | |
-| ACN | 5.13 | 3.5 % | 0.132 | 1,097,483,381 $ | 238.35 | |
-| GE | 5.11 | 2.6 % | 0.006 | 1,485,330,246 $ | 331.70 | |
-| META | 5.02 | 2.6 % | 0.026 | 9,567,957,584 $ | 633.47 | |
-| TXN | 4.99 | 2.9 % | 0.079 | 1,722,550,661 $ | 284.44 | |
-| GM | 4.97 | 2.5 % | 0.027 | 586,691,200 $ | 84.43 | |
-| IBM | 4.96 | 2.7 % | 0.048 | 1,322,355,842 $ | 245.24 | |
-| AMZN | 4.96 | 2.4 % | 0.001 | 9,901,525,994 $ | 258.74 | |
-| TGT | 4.84 | 2.5 % | 0.048 | 620,056,691 $ | 170.99 | |
-| PYPL | 4.83 | 2.5 % | 0.048 | 685,762,725 $ | 59.16 | |
-| ELV | 4.79 | 2.6 % | 0.064 | 519,466,681 $ | 390.34 | |
-| DE | 4.76 | 2.5 % | 0.062 | 744,876,975 $ | 658.96 | |
-| COP | 4.75 | 2.2 % | 0.022 | 834,458,126 $ | 138.48 | |
-| SBUX | 4.72 | 2.4 % | 0.042 | 716,073,842 $ | 109.26 | |
-| SYK | 4.66 | 2.4 % | 0.059 | 737,547,315 $ | 326.80 | |
-| RTX | 4.65 | 2.1 % | 0.023 | 938,941,780 $ | 199.02 | |
-| XOM | 4.63 | 2.0 % | 0.006 | 2,305,711,903 $ | 161.50 | |
-| SPGI | 4.61 | 2.2 % | 0.036 | 802,737,918 $ | 462.05 | |
-
-### 📊 Volymspikar (möjlig nyhetshändelse)
-
-Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyheter, sektor-rörelse) snarare än normal oscillation. Kolla gärna manuellt innan du litar på fyndet.
-
-- **MRK**: 3.2x normal volym, +1.5 % samma dag
+| AMD | 5.79 | 4.5 % | 0.036 | 11,515,878,954 $ | 457.23 | |
+| PANW | 5.49 | 4.0 % | 0.089 | 1,815,223,193 $ | 394.50 | |
+| ABNB | 5.10 | 2.9 % | 0.05 | 560,269,575 $ | 184.23 | |
+| GE | 5.08 | 2.6 % | 0.011 | 1,485,330,246 $ | 338.21 | |
+| TSLA | 5.07 | 3.2 % | 0.109 | 19,583,549,414 $ | 422.38 | |
+| GM | 5.06 | 2.5 % | 0.012 | 585,308,340 $ | 84.53 | |
+| TXN | 5.04 | 2.9 % | 0.07 | 1,732,227,997 $ | 287.19 | |
+| ACN | 5.00 | 3.5 % | 0.156 | 1,095,484,869 $ | 232.76 | |
+| META | 4.99 | 2.6 % | 0.032 | 9,580,446,533 $ | 642.08 | |
+| VRTX | 4.91 | 2.4 % | 0.008 | 600,295,446 $ | 532.69 | |
+| AMZN | 4.88 | 2.4 % | 0.018 | 9,901,525,994 $ | 261.80 | |
+| ELV | 4.86 | 2.6 % | 0.055 | 519,466,681 $ | 380.66 | |
+| IBM | 4.78 | 2.7 % | 0.078 | 1,322,355,842 $ | 249.29 | |
+| DE | 4.77 | 2.5 % | 0.058 | 745,195,958 $ | 647.49 | |
+| MRK | 4.75 | 2.3 % | 0.025 | 1,220,168,425 $ | 145.32 | |
+| TGT | 4.72 | 2.5 % | 0.069 | 619,476,843 $ | 172.63 | |
+| BMY | 4.65 | 2.2 % | 0.026 | 641,400,268 $ | 63.28 | |
+| RTX | 4.63 | 2.1 % | 0.028 | 938,941,780 $ | 202.56 | |
+| ABT | 4.57 | 2.0 % | 0.023 | 950,161,912 $ | 107.39 | |
+| COP | 4.56 | 2.2 % | 0.053 | 835,944,127 $ | 141.70 | |
 
 ---
 
