@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-01 08:19 UTC*
+*Genererad 2026-12-02 14:54 UTC*
 
 ## Portfölj
 
@@ -12,7 +12,7 @@
 | Exponering | 0 % (tak 30 %) |
 | Kapital i vila | 100 % |
 | Öppna positioner | 0 |
-| Referens: äga alla bolag lika mycket | -15.43 % |
+| Referens: äga alla bolag lika mycket | -15.00 % |
 
 ## Dagens händelser
 
@@ -44,43 +44,53 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 ## Screener
 
-77 av 298 bolag passar kriterierna.
+75 av 296 bolag passar kriterierna.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
-| XMR.ST | 5.90 | 12.3 % | 0.015 | 105,892 kr | 0.03 | |
-| VETT.ST | 5.41 | 10.2 % | 0.088 | 297,334 kr | 3.60 | |
-| CFISH.ST | 5.26 | 8.7 % | 0.097 | 208,386 kr | 1.55 | |
-| INIT.ST | 5.26 | 6.8 % | 0.0 | 231,929 kr | 2.39 | |
-| SPRINT.ST | 5.23 | 6.8 % | 0.006 | 1,016,772 kr | 3.28 | |
-| BRAVE.ST | 5.22 | 8.1 % | 0.073 | 445,354 kr | 2.23 | |
-| BIOEX.ST | 5.09 | 8.7 % | 0.122 | 162,393 kr | 2.74 | |
-| FREEM.ST | 5.07 | 7.6 % | 0.071 | 535,321 kr | 1.03 | |
-| AIRA.ST | 4.88 | 10.0 % | 0.168 | 331,621 kr | 5.58 | |
-| ARCT.ST | 4.82 | 6.2 % | 0.038 | 244,683 kr | 5.30 | |
-| ENVAR.ST | 4.69 | 5.8 % | 0.038 | 156,526 kr | 47.70 | |
-| ONCOZ.ST | 4.67 | 7.1 % | 0.103 | 135,258 kr | 2.78 | |
-| KLAR.ST | 4.61 | 7.7 % | 0.143 | 501,454 kr | 0.50 | |
-| DMXSE-SDB.ST | 4.53 | 8.8 % | 0.213 | 441,965 kr | 2.46 | |
-| ENZY.ST | 4.51 | 5.8 % | 0.065 | 142,084 kr | 2.38 | |
-| VUXEN.ST | 4.45 | 4.5 % | 0.005 | 195,960 kr | 27.40 | |
-| BLINC-B.ST | 4.33 | 8.3 % | 0.217 | 756,066 kr | 0.03 | |
-| MAGI.ST | 4.29 | 5.1 % | 0.061 | 286,553 kr | 8.84 | |
-| HAYPP.ST | 4.27 | 4.0 % | 0.01 | 4,400,807 kr | 146.80 | |
-| IMP-A-SDB.ST | 4.27 | 4.5 % | 0.032 | 1,305,517 kr | 59.70 | |
+| XMR.ST | 5.90 | 12.8 % | 0.015 | 105,892 kr | 0.02 | |
+| CFISH.ST | 5.51 | 8.8 % | 0.062 | 207,857 kr | 1.66 | |
+| IMPC.ST | 5.45 | 7.7 % | 0.016 | 149,940 kr | 3.05 | |
+| BIOEX.ST | 5.34 | 8.7 % | 0.084 | 160,729 kr | 2.65 | |
+| VETT.ST | 5.26 | 10.2 % | 0.111 | 313,070 kr | 4.18 | 📊 |
+| INIT.ST | 5.16 | 6.8 % | 0.015 | 231,223 kr | 2.30 | |
+| AIRA.ST | 5.07 | 9.8 % | 0.139 | 331,621 kr | 5.48 | |
+| ARCT.ST | 5.03 | 6.2 % | 0.006 | 248,373 kr | 5.90 | 📊 |
+| GSKR-SDB.ST | 5.03 | 8.9 % | 0.139 | 130,494 kr | 17.10 | |
+| SPRINT.ST | 4.94 | 6.9 % | 0.052 | 1,031,561 kr | 3.21 | |
+| ENVAR.ST | 4.83 | 5.8 % | 0.015 | 147,907 kr | 48.70 | |
+| ONCOZ.ST | 4.77 | 7.1 % | 0.089 | 130,031 kr | 2.77 | 📊 |
+| FSPORT.ST | 4.67 | 12.3 % | 0.2 | 142,756 kr | 0.02 | |
+| AVT-B.ST | 4.66 | 5.1 % | 0.009 | 553,930 kr | 3.07 | |
+| KLAR.ST | 4.55 | 7.7 % | 0.152 | 501,454 kr | 0.51 | |
+| MAGI.ST | 4.50 | 5.1 % | 0.03 | 286,553 kr | 8.98 | |
+| ENZY.ST | 4.49 | 5.8 % | 0.068 | 143,479 kr | 2.45 | |
+| DMXSE-SDB.ST | 4.48 | 8.8 % | 0.22 | 434,235 kr | 2.34 | |
+| VUXEN.ST | 4.41 | 4.5 % | 0.011 | 199,841 kr | 27.30 | |
+| IMP-A-SDB.ST | 4.38 | 4.5 % | 0.016 | 1,347,605 kr | 61.10 | |
 
 ### Varningar
 
 - **XMR.ST**: Tunn omsattning (105,892 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **VETT.ST**: Tunn omsattning (297,334 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **CFISH.ST**: Tunn omsattning (208,386 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **INIT.ST**: Tunn omsattning (231,929 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **BIOEX.ST**: Tunn omsattning (162,393 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **ARCT.ST**: Tunn omsattning (244,683 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **ENVAR.ST**: Tunn omsattning (156,526 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **ONCOZ.ST**: Tunn omsattning (135,258 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **DMXSE-SDB.ST**: Aktien ar ner 62% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar.
-- **ENZY.ST**: Tunn omsattning (142,084 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **CFISH.ST**: Tunn omsattning (207,857 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **IMPC.ST**: Tunn omsattning (149,940 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **BIOEX.ST**: Tunn omsattning (160,729 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **INIT.ST**: Tunn omsattning (231,223 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **ARCT.ST**: Tunn omsattning (248,373 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **GSKR-SDB.ST**: Tunn omsattning (130,494 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **ENVAR.ST**: Tunn omsattning (147,907 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **ONCOZ.ST**: Aktien ar ner 59% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (130,031 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **FSPORT.ST**: Aktien ar ner 51% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (142,756 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+
+### 📊 Volymspikar (möjlig nyhetshändelse)
+
+Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyheter, sektor-rörelse) snarare än normal oscillation. Kolla gärna manuellt innan du litar på fyndet.
+
+- **VETT.ST**: 4.4x normal volym, +7.2 % samma dag
+- **ARCT.ST**: 3.3x normal volym, +8.9 % samma dag
+- **ONCOZ.ST**: 4.3x normal volym, -3.8 % samma dag
+- **BRAVE.ST**: 13.9x normal volym, -22.6 % samma dag
+- **KJELL.ST**: 6.9x normal volym, +1.7 % samma dag
 
 ---
 
