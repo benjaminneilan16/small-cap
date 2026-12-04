@@ -1,4 +1,5 @@
 id,ticker,side,limit_price,shares,placed_date,status,filled_date,fill_price,gap_pct,cancel_reason,position_id,adjustments_count,original_limit_price
+230,DE,buy,639.1584,3.0,2026-12-04,open,,,,,,0,
 229,AMD,buy,482.1575,4.0,2026-12-03,open,,,,,,0,
 228,RTX,buy,198.3135,9.0,2026-12-01,open,,,,,,0,
 227,PANW,buy,387.8016,5.0,2026-12-01,filled,2026-12-02,387.8016,0.35,,132,0,
