@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-03 19:20 UTC*
+*Genererad 2026-12-05 00:38 UTC*
 
 ## Portfölj
 
@@ -86,13 +86,14 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyheter, sektor-rörelse) snarare än normal oscillation. Kolla gärna manuellt innan du litar på fyndet.
 
-- **ARCT.ST**: 13.9x normal volym, -6.9 % samma dag
+- **ARCT.ST**: 14.0x normal volym, -6.9 % samma dag
 - **VSSAB-B.ST**: 3.4x normal volym, +1.0 % samma dag
+- **ARFA.ST**: 3.6x normal volym, +2.6 % samma dag
 - **CALVIK.ST**: 3.2x normal volym, +0.8 % samma dag
 - **NEXAM.ST**: 3.1x normal volym, -2.5 % samma dag
 - **CLAV.ST**: 6.6x normal volym, +7.5 % samma dag
-- **TERNOR.ST**: 5.9x normal volym, -0.6 % samma dag
-- **WAYS.ST**: 5.7x normal volym, +1.7 % samma dag
+- **TERNOR.ST**: 7.3x normal volym, -0.6 % samma dag
+- **WAYS.ST**: 5.8x normal volym, +1.7 % samma dag
 - **ADVE.ST**: 17.5x normal volym, +13.1 % samma dag
 - **CLBIO.ST**: 7.6x normal volym, -8.2 % samma dag
 
