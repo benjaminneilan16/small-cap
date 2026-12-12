@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-11 08:53 UTC*
+*Genererad 2026-12-12 09:09 UTC*
 
 ## Portfölj
 
@@ -12,7 +12,7 @@
 | Exponering | 0 % (tak 30 %) |
 | Kapital i vila | 100 % |
 | Öppna positioner | 0 |
-| Referens: äga alla bolag lika mycket | -15.52 % |
+| Referens: äga alla bolag lika mycket | -15.45 % |
 
 ## Dagens händelser
 
@@ -44,49 +44,54 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 ## Screener
 
-71 av 296 bolag passar kriterierna.
+69 av 296 bolag passar kriterierna.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
-| XMR.ST | 5.87 | 12.9 % | 0.019 | 105,892 kr | 0.02 | |
-| AIRA.ST | 5.58 | 9.4 % | 0.063 | 323,595 kr | 4.80 | |
-| BIOEX.ST | 5.46 | 8.7 % | 0.066 | 159,414 kr | 2.69 | |
-| INIT.ST | 5.22 | 6.8 % | 0.007 | 222,690 kr | 2.07 | |
-| CFISH.ST | 5.21 | 8.5 % | 0.095 | 197,947 kr | 1.51 | |
-| BRAIN.ST | 5.16 | 6.9 % | 0.024 | 321,495 kr | 1.10 | |
-| BIOVIC-B.ST | 5.14 | 8.3 % | 0.095 | 119,461 kr | 0.36 | |
-| VETT.ST | 4.89 | 10.2 % | 0.166 | 313,070 kr | 4.06 | |
-| GSKR-SDB.ST | 4.87 | 9.1 % | 0.169 | 121,599 kr | 15.85 | |
-| ONCOZ.ST | 4.85 | 7.0 % | 0.072 | 121,071 kr | 2.85 | |
-| DMXSE-SDB.ST | 4.84 | 8.9 % | 0.168 | 403,255 kr | 1.73 | |
-| BEAMMW-B.ST | 4.83 | 6.2 % | 0.035 | 1,148,852 kr | 17.00 | |
-| ARCT.ST | 4.83 | 6.2 % | 0.034 | 261,746 kr | 6.61 | |
-| ENVAR.ST | 4.80 | 5.8 % | 0.019 | 145,508 kr | 47.20 | |
-| DICOT.ST | 4.42 | 6.5 % | 0.111 | 2,020,068 kr | 0.20 | |
-| VUXEN.ST | 4.37 | 4.5 % | 0.018 | 200,618 kr | 27.60 | |
-| MAGI.ST | 4.36 | 5.1 % | 0.051 | 291,339 kr | 9.40 | |
-| HAYPP.ST | 4.30 | 4.0 % | 0.006 | 4,269,655 kr | 147.80 | |
-| IMP-A-SDB.ST | 4.29 | 4.5 % | 0.03 | 1,383,827 kr | 62.20 | |
-| BLINC-B.ST | 4.21 | 8.4 % | 0.24 | 753,629 kr | 0.03 | |
+| XMR.ST | 5.87 | 13.1 % | 0.019 | 105,892 kr | 0.02 | |
+| AIRA.ST | 5.64 | 9.4 % | 0.054 | 330,771 kr | 4.69 | |
+| BIOEX.ST | 5.50 | 8.7 % | 0.059 | 160,729 kr | 2.67 | |
+| BIOVIC-B.ST | 5.38 | 8.3 % | 0.06 | 120,974 kr | 0.34 | |
+| BRAIN.ST | 5.26 | 6.9 % | 0.008 | 324,005 kr | 1.08 | 📊 |
+| GSKR-SDB.ST | 5.22 | 9.2 % | 0.117 | 123,789 kr | 17.90 | 📊 |
+| CFISH.ST | 5.21 | 8.5 % | 0.096 | 197,947 kr | 1.50 | |
+| INIT.ST | 5.18 | 6.8 % | 0.014 | 222,690 kr | 2.19 | |
+| ARCT.ST | 4.83 | 6.2 % | 0.034 | 263,461 kr | 6.60 | |
+| VETT.ST | 4.83 | 10.2 % | 0.176 | 313,070 kr | 3.95 | |
+| DMXSE-SDB.ST | 4.80 | 8.9 % | 0.174 | 403,255 kr | 1.69 | |
+| ENVAR.ST | 4.75 | 5.8 % | 0.026 | 145,508 kr | 47.60 | |
+| BEAMMW-B.ST | 4.75 | 6.2 % | 0.047 | 1,148,852 kr | 17.40 | |
+| ACCON.ST | 4.53 | 5.6 % | 0.049 | 1,792,180 kr | 11.48 | |
+| ONCOZ.ST | 4.51 | 7.0 % | 0.124 | 119,421 kr | 2.68 | |
+| VUXEN.ST | 4.41 | 4.5 % | 0.013 | 200,813 kr | 28.60 | |
+| DICOT.ST | 4.32 | 6.5 % | 0.127 | 2,020,068 kr | 0.20 | |
+| TERNOR.ST | 4.26 | 3.8 % | 0.003 | 1,611,989 kr | 39.50 | |
+| IMP-A-SDB.ST | 4.24 | 4.5 % | 0.038 | 1,383,827 kr | 62.90 | |
+| NEXAM.ST | 4.23 | 6.0 % | 0.117 | 169,784 kr | 2.24 | |
 
 ### Varningar
 
 - **XMR.ST**: Tunn omsattning (105,892 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **BIOEX.ST**: Tunn omsattning (159,414 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **INIT.ST**: Tunn omsattning (222,690 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **BIOEX.ST**: Tunn omsattning (160,729 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **BIOVIC-B.ST**: Tunn omsattning (120,974 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **GSKR-SDB.ST**: Tunn omsattning (123,789 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **CFISH.ST**: Tunn omsattning (197,947 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **BIOVIC-B.ST**: Tunn omsattning (119,461 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **GSKR-SDB.ST**: Tunn omsattning (121,599 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **ONCOZ.ST**: Aktien ar ner 58% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (121,071 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **INIT.ST**: Tunn omsattning (222,690 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **ARCT.ST**: Tunn omsattning (263,461 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **DMXSE-SDB.ST**: Aktien ar ner 74% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar.
-- **ARCT.ST**: Tunn omsattning (261,746 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **ENVAR.ST**: Tunn omsattning (145,508 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **ONCOZ.ST**: Aktien ar ner 59% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (119,421 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 
 ### 📊 Volymspikar (möjlig nyhetshändelse)
 
 Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyheter, sektor-rörelse) snarare än normal oscillation. Kolla gärna manuellt innan du litar på fyndet.
 
-- **BOKUS.ST**: 5.5x normal volym, -0.5 % samma dag
+- **BRAIN.ST**: 3.5x normal volym, -10.2 % samma dag
+- **GSKR-SDB.ST**: 3.0x normal volym, +7.2 % samma dag
+- **CLS-B.ST**: 3.2x normal volym, +7.6 % samma dag
+- **BOAT.ST**: 3.8x normal volym, -1.6 % samma dag
+- **BOKUS.ST**: 5.9x normal volym, -0.2 % samma dag
+- **VERT-B.ST**: 25.2x normal volym, +4.3 % samma dag
 
 ---
 
