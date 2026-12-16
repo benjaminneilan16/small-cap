@@ -1,6 +1,6 @@
 # Småbolagsrapport — USA Blue chips
 
-*Genererad 2026-12-15 15:14 UTC*
+*Genererad 2026-12-16 09:25 UTC*
 
 ## Portfölj
 
@@ -18,11 +18,7 @@
 
 ## Dagens händelser
 
-**Nya positioner**
-
-| Bolag | Pris | Antal | Mål | Gap vid fyllnad |
-|---|---|---|---|---|
-| ACN | 230.45 | 8 | 253.49 | 1.9 % |
+Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 ## Resultat hittills
 
