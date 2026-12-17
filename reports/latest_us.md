@@ -1,75 +1,79 @@
 # Småbolagsrapport — USA Blue chips
 
-*Genererad 2026-12-16 09:25 UTC*
+*Genererad 2026-12-17 01:41 UTC*
 
 ## Portfölj
 
 | | |
 |---|---|
-| Totalt värde | 47,436 $ |
-| Varav kontant | 17,508 $ |
-| Avkastning | -5.13 % |
-| Exponering | 63 % (tak 60 %) |
-| Kapital i vila | 37 % |
-| Öppna positioner | 18 |
-| Referens: äga alla bolag lika mycket | -5.15 % |
+| Totalt värde | 47,204 $ |
+| Varav kontant | 18,688 $ |
+| Avkastning | -5.59 % |
+| Exponering | 60 % (tak 60 %) |
+| Kapital i vila | 40 % |
+| Öppna positioner | 17 |
+| Referens: äga alla bolag lika mycket | -5.97 % |
 
-> ⚠️ Exponeringen (63 %) ligger nära taket (60 %). Få eller inga nya ordrar läggs förrän positioner stängs och frigör kapital.
+> ⚠️ Exponeringen (60 %) ligger nära taket (60 %). Få eller inga nya ordrar läggs förrän positioner stängs och frigör kapital.
 
 ## Dagens händelser
 
-Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
+**Stängda positioner**
+
+| Bolag | Anledning | Resultat | Dagar | Max motgång |
+|---|---|---|---|---|
+| QCOM | STOP LOSS | -212 $ | 57 | -16.1 % |
 
 ## Resultat hittills
 
 | | |
 |---|---|
-| Avslutade affärer | 26 |
-| Resultat | -949 $ |
-| Vinstandel | 50 % |
+| Avslutade affärer | 27 |
+| Resultat | -1,161 $ |
+| Vinstandel | 48 % |
 | Snittvinst | +176 $ |
-| Snittförlust | -249 $ |
-| Profit factor | 0.71 |
-| Snitt hålltid | 17 dagar |
+| Snittförlust | -246 $ |
+| Profit factor | 0.66 |
+| Snitt hålltid | 19 dagar |
 
 ### Nyckeltal för strategin
 
 **Fyllnadsgrad: 44.9 %** — andelen ordrar som blev affärer. Låg siffra är normalt: *"de flesta ordrar blir aldrig affärer"*.
 
-**Genomsnittlig maximal motgång: -12.2 %** — hur långt ner positionerna gick innan de stängdes. Detta är måttet på adverse selection: blir du systematiskt fylld precis innan det fortsätter ner?
+**Genomsnittlig maximal motgång: -12.4 %** — hur långt ner positionerna gick innan de stängdes. Detta är måttet på adverse selection: blir du systematiskt fylld precis innan det fortsätter ner?
 
 **Genomsnittligt gap vid fyllnad: 1.9 %** — 4 fyllnad(er) hade ett gap över 5 %. Stigande snitt över tid kan betyda att screenern allt oftare fångar fallande knivar snarare än sunda studsar.
 
-**Exit-orsaker:** STOP LOSS (13), MAL NATT (13)
+**Exit-orsaker:** STOP LOSS (14), MAL NATT (13)
 
-> Bara 26 avslutade affarer -- for tidigt for slutsatser. 13 av 26 affarer stoppades ut. Hog andel tyder pa adverse selection: du blir fylld nar nagon saljer av ett skal du inte kanner till. Genomsnittlig maximal motgang -12.2% -- positionerna gar djupt back innan de vander. Det ar market makings grundproblem.
+> Bara 27 avslutade affarer -- for tidigt for slutsatser. 14 av 27 affarer stoppades ut. Hog andel tyder pa adverse selection: du blir fylld nar nagon saljer av ett skal du inte kanner till. Genomsnittlig maximal motgang -12.4% -- positionerna gar djupt back innan de vander. Det ar market makings grundproblem.
 
 ## Screener
 
-48 av 103 bolag passar kriterierna.
+47 av 103 bolag passar kriterierna.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
-| PANW | 5.49 | 4.1 % | 0.089 | 1,897,796,807 $ | 434.81 | |
-| ACN | 5.24 | 3.5 % | 0.117 | 1,103,429,892 $ | 228.46 | |
-| PYPL | 5.01 | 2.6 % | 0.023 | 665,530,418 $ | 53.73 | |
-| GM | 4.99 | 2.6 % | 0.027 | 569,706,836 $ | 81.26 | |
-| TGT | 4.95 | 2.6 % | 0.033 | 620,056,691 $ | 162.50 | |
-| GE | 4.91 | 2.6 % | 0.043 | 1,481,359,641 $ | 332.93 | |
-| TMO | 4.90 | 2.4 % | 0.006 | 1,145,972,017 $ | 662.63 | |
-| ABNB | 4.89 | 2.9 % | 0.084 | 561,127,911 $ | 184.21 | |
-| AMZN | 4.89 | 2.4 % | 0.017 | 9,848,432,845 $ | 254.08 | |
-| CSCO | 4.81 | 2.5 % | 0.045 | 1,932,697,957 $ | 117.64 | |
-| DHR | 4.80 | 2.4 % | 0.024 | 772,811,296 $ | 220.56 | |
-| GILD | 4.75 | 2.4 % | 0.043 | 871,365,149 $ | 156.53 | |
-| META | 4.74 | 2.7 % | 0.087 | 9,624,628,413 $ | 666.58 | |
-| ABT | 4.73 | 2.1 % | 0.0 | 950,161,912 $ | 103.00 | |
-| VRTX | 4.72 | 2.4 % | 0.032 | 598,874,839 $ | 526.42 | |
-| IBM | 4.54 | 2.8 % | 0.132 | 1,356,814,456 $ | 263.78 | |
-| MDT | 4.53 | 2.0 % | 0.022 | 755,270,984 $ | 93.46 | |
-| PGR | 4.48 | 2.1 % | 0.048 | 582,319,520 $ | 220.14 | |
-| VZ | 4.46 | 1.9 % | 0.016 | 1,103,803,511 $ | 48.22 | |
-| RTX | 4.35 | 2.1 % | 0.072 | 922,286,554 $ | 204.27 | |
+| PANW | 5.46 | 4.1 % | 0.095 | 1,905,508,927 $ | 439.64 | |
+| ACN | 5.26 | 3.5 % | 0.115 | 1,110,742,180 $ | 227.78 | |
+| TGT | 5.11 | 2.6 % | 0.006 | 620,056,691 $ | 158.61 | |
+| PYPL | 5.10 | 2.6 % | 0.009 | 665,530,418 $ | 53.05 | |
+| ABNB | 5.02 | 2.9 % | 0.063 | 562,361,379 $ | 180.12 | |
+| GE | 4.98 | 2.6 % | 0.031 | 1,482,517,280 $ | 329.15 | |
+| TMO | 4.90 | 2.4 % | 0.007 | 1,153,633,066 $ | 662.67 | |
+| GILD | 4.84 | 2.4 % | 0.028 | 871,524,597 $ | 154.43 | |
+| AMZN | 4.83 | 2.4 % | 0.029 | 9,848,432,845 $ | 250.87 | |
+| VRTX | 4.79 | 2.4 % | 0.018 | 600,295,446 $ | 519.85 | |
+| CSCO | 4.78 | 2.5 % | 0.051 | 1,937,110,086 $ | 118.44 | |
+| DHR | 4.76 | 2.4 % | 0.032 | 778,615,173 $ | 221.93 | |
+| ABT | 4.70 | 2.1 % | 0.005 | 950,161,912 $ | 103.45 | |
+| META | 4.68 | 2.7 % | 0.098 | 9,624,628,413 $ | 657.72 | |
+| RTX | 4.57 | 2.1 % | 0.037 | 927,838,605 $ | 199.65 | |
+| VZ | 4.54 | 1.9 % | 0.004 | 1,105,911,015 $ | 47.80 | |
+| IBM | 4.49 | 2.8 % | 0.141 | 1,360,320,488 $ | 265.64 | |
+| MDT | 4.49 | 2.0 % | 0.032 | 756,241,399 $ | 94.28 | |
+| PGR | 4.48 | 2.1 % | 0.049 | 583,595,900 $ | 220.33 | |
+| SBUX | 4.39 | 2.4 % | 0.1 | 711,304,462 $ | 102.90 | |
 
 ---
 
