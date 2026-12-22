@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-18 21:35 UTC*
+*Genererad 2026-12-22 00:02 UTC*
 
 ## Portfölj
 
@@ -12,7 +12,7 @@
 | Exponering | 0 % (tak 30 %) |
 | Kapital i vila | 100 % |
 | Öppna positioner | 0 |
-| Referens: äga alla bolag lika mycket | -15.47 % |
+| Referens: äga alla bolag lika mycket | -15.48 % |
 
 ## Dagens händelser
 
@@ -50,7 +50,7 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 |---|---|---|---|---|---|---|
 | DMXSE-SDB.ST | 5.85 | 8.9 % | 0.019 | 379,947 kr | 2.84 | 📊 |
 | XMR.ST | 5.78 | 13.3 % | 0.033 | 114,475 kr | 0.02 | 📊 |
-| BIOVIC-B.ST | 5.67 | 8.3 % | 0.016 | 120,279 kr | 0.32 | |
+| BIOVIC-B.ST | 5.67 | 8.3 % | 0.016 | 120,609 kr | 0.32 | |
 | AIRA.ST | 5.60 | 8.9 % | 0.057 | 323,032 kr | 4.72 | |
 | CFISH.ST | 5.13 | 8.7 % | 0.114 | 197,650 kr | 1.33 | |
 | BIOEX.ST | 5.10 | 8.7 % | 0.119 | 157,122 kr | 2.77 | |
@@ -73,7 +73,7 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 - **DMXSE-SDB.ST**: Aktien ar ner 57% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar.
 - **XMR.ST**: Tunn omsattning (114,475 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
-- **BIOVIC-B.ST**: Tunn omsattning (120,279 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **BIOVIC-B.ST**: Tunn omsattning (120,609 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **CFISH.ST**: Tunn omsattning (197,650 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **BIOEX.ST**: Tunn omsattning (157,122 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **INIT.ST**: Tunn omsattning (222,690 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
@@ -89,13 +89,13 @@ Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyh
 - **DMXSE-SDB.ST**: 3.0x normal volym, +13.6 % samma dag
 - **XMR.ST**: 8.8x normal volym, +0.8 % samma dag
 - **VUXEN.ST**: 3.8x normal volym, -0.7 % samma dag
+- **ARFA.ST**: 3.1x normal volym, -3.9 % samma dag
 - **AVT-B.ST**: 3.2x normal volym, -6.2 % samma dag
 - **FREJA.ST**: 3.5x normal volym, +2.3 % samma dag
 - **ORT-B.ST**: 4.0x normal volym, +0.1 % samma dag
-- **OGUN-B.ST**: 3.1x normal volym, +1.9 % samma dag
+- **OGUN-B.ST**: 3.0x normal volym, +1.9 % samma dag
 - **PAX.ST**: 3.2x normal volym, +2.2 % samma dag
-- **VERT-B.ST**: 12.9x normal volym, +1.1 % samma dag
-- **QAIR.ST**: 3.2x normal volym, -0.7 % samma dag
+- **VERT-B.ST**: 13.5x normal volym, +1.1 % samma dag
 
 ---
 
