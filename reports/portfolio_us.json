@@ -1,15 +1,15 @@
 {
   "market": "us",
-  "generated_at": "2026-12-21 21:50 UTC",
-  "total_value": 48454.94,
+  "generated_at": "2026-12-22 02:32 UTC",
+  "total_value": 48788.32,
   "cash": 20610.31,
-  "market_value": 27844.63,
+  "market_value": 28178.01,
   "starting_capital": 50000.0,
-  "return_pct": -3.09,
-  "exposure_pct": 57.5,
+  "return_pct": -2.42,
+  "exposure_pct": 57.8,
   "exposure_cap_pct": 60.0,
-  "idle_capital_pct": 42.5,
+  "idle_capital_pct": 42.2,
   "open_positions": 16,
   "currency": "$",
-  "benchmark_pct": -2.1
+  "benchmark_pct": -1.76
 }
