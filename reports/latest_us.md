@@ -1,6 +1,6 @@
 # Småbolagsrapport — USA Blue chips
 
-*Genererad 2026-12-23 00:58 UTC*
+*Genererad 2026-12-24 01:05 UTC*
 
 ## Portfölj
 
@@ -50,7 +50,7 @@ Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
-| AMD | 5.46 | 4.6 % | 0.094 | 11,741,136,504 $ | 475.64 | |
+| AMD | 5.46 | 4.6 % | 0.094 | 11,773,659,855 $ | 475.64 | |
 | TXN | 5.42 | 3.1 % | 0.028 | 1,793,013,411 $ | 291.86 | |
 | TSLA | 5.39 | 3.3 % | 0.062 | 18,892,455,278 $ | 392.16 | |
 | AVGO | 5.34 | 3.2 % | 0.063 | 8,479,983,340 $ | 388.94 | |
