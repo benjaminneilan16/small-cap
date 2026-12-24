@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-23 22:34 UTC*
+*Genererad 2026-12-24 22:29 UTC*
 
 ## Portfölj
 
@@ -21,20 +21,20 @@
 | Bolag | Limitpris | Antal |
 |---|---|---|
 | XMR.ST | 0.02 | 39648 |
-| AIRA.ST | 4.14 | 230 |
-| CFISH.ST | 1.37 | 697 |
-| GSKR-SDB.ST | 16.08 | 59 |
-| DMXSE-SDB.ST | 1.92 | 498 |
-| BIOEX.ST | 2.65 | 360 |
-| BIOVIC-B.ST | 0.34 | 2819 |
-| INIT.ST | 1.86 | 513 |
-| VETT.ST | 3.45 | 276 |
-| CLS-B.ST | 1.70 | 561 |
-| ENVAR.ST | 45.27 | 21 |
-| BRAIN.ST | 1.10 | 865 |
-| NEXAM.ST | 2.42 | 394 |
-| AVT-B.ST | 2.76 | 345 |
-| FLEXQ.ST | 30.39 | 31 |
+| KLAR.ST | 0.46 | 2095 |
+| ARCT.ST | 5.99 | 159 |
+| ACCON.ST | 12.49 | 76 |
+| ONCOZ.ST | 2.50 | 382 |
+| NANEXA.ST | 9.67 | 98 |
+| DICOT.ST | 0.20 | 4721 |
+| ENZY.ST | 2.06 | 464 |
+| STIL.ST | 244.50 | 3 |
+| BOAT.ST | 11.73 | 81 |
+| MAGI.ST | 9.30 | 102 |
+| BEAMMW-B.ST | 14.96 | 63 |
+| ALCA.ST | 30.34 | 31 |
+| CLBIO.ST | 12.53 | 76 |
+| TAGM-B.ST | 30.29 | 31 |
 
 ## Resultat hittills
 
@@ -50,7 +50,7 @@
 
 ### Nyckeltal för strategin
 
-**Fyllnadsgrad: 77.8 %** — andelen ordrar som blev affärer. Låg siffra är normalt: *"de flesta ordrar blir aldrig affärer"*.
+**Fyllnadsgrad: 77.3 %** — andelen ordrar som blev affärer. Låg siffra är normalt: *"de flesta ordrar blir aldrig affärer"*.
 
 **Genomsnittlig maximal motgång: -9.1 %** — hur långt ner positionerna gick innan de stängdes. Detta är måttet på adverse selection: blir du systematiskt fylld precis innan det fortsätter ner?
 
@@ -77,7 +77,7 @@
 | VETT.ST | 5.05 | 9.8 % | 0.143 | 322,783 kr | 3.75 | |
 | CLS-B.ST | 5.03 | 6.1 % | 0.0 | 165,637 kr | 1.85 | |
 | ENVAR.ST | 4.90 | 5.8 % | 0.003 | 143,658 kr | 46.20 | |
-| BRAIN.ST | 4.80 | 7.0 % | 0.079 | 347,780 kr | 1.20 | |
+| BRAIN.ST | 4.80 | 7.0 % | 0.079 | 347,780 kr | 1.20 | 📊 |
 | NEXAM.ST | 4.70 | 6.0 % | 0.045 | 163,227 kr | 2.44 | |
 | AVT-B.ST | 4.63 | 5.4 % | 0.027 | 525,054 kr | 2.88 | |
 | FLEXQ.ST | 4.61 | 5.7 % | 0.045 | 591,976 kr | 31.70 | |
@@ -104,6 +104,7 @@
 
 Onormal volym kombinerat med stort prisfall — kan betyda att något hänt (nyheter, sektor-rörelse) snarare än normal oscillation. Kolla gärna manuellt innan du litar på fyndet.
 
+- **BRAIN.ST**: 4.6x normal volym, +4.3 % samma dag
 - **STIL.ST**: 3.7x normal volym, -1.0 % samma dag
 - **VUXEN.ST**: 4.1x normal volym, +4.9 % samma dag
 - **NREST.ST**: 6.7x normal volym, -1.1 % samma dag
