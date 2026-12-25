@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-24 22:29 UTC*
+*Genererad 2026-12-25 22:28 UTC*
 
 ## Portfölj
 
@@ -20,21 +20,21 @@
 
 | Bolag | Limitpris | Antal |
 |---|---|---|
-| XMR.ST | 0.02 | 39648 |
-| KLAR.ST | 0.46 | 2095 |
-| ARCT.ST | 5.99 | 159 |
-| ACCON.ST | 12.49 | 76 |
-| ONCOZ.ST | 2.50 | 382 |
-| NANEXA.ST | 9.67 | 98 |
-| DICOT.ST | 0.20 | 4721 |
-| ENZY.ST | 2.06 | 464 |
-| STIL.ST | 244.50 | 3 |
-| BOAT.ST | 11.73 | 81 |
-| MAGI.ST | 9.30 | 102 |
-| BEAMMW-B.ST | 14.96 | 63 |
-| ALCA.ST | 30.34 | 31 |
-| CLBIO.ST | 12.53 | 76 |
-| TAGM-B.ST | 30.29 | 31 |
+| ARFA.ST | 64.85 | 14 |
+| FERRO.ST | 3.12 | 305 |
+| KAMBI.ST | 168.91 | 5 |
+| AGROUP.ST | 34.83 | 27 |
+| AAC.ST | 88.32 | 10 |
+| UTG.ST | 19.48 | 49 |
+| IMP-A-SDB.ST | 64.44 | 14 |
+| ADTR.ST | 39.09 | 24 |
+| BOKUS.ST | 71.92 | 13 |
+| ALZCUR.ST | 5.59 | 170 |
+| VUXEN.ST | 31.56 | 30 |
+| TERNOR.ST | 39.78 | 24 |
+| HAYPP.ST | 148.65 | 6 |
+| SNM-SDB.ST | 1.46 | 653 |
+| VSSAB-B.ST | 151.29 | 6 |
 
 ## Resultat hittills
 
