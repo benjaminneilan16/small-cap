@@ -1,4 +1,5 @@
 id,ticker,side,limit_price,shares,placed_date,status,filled_date,fill_price,gap_pct,cancel_reason,position_id,adjustments_count,original_limit_price
+236,AMD,buy,461.856,4.0,2026-12-26,open,,,,,,0,
 235,COST,buy,1009.7377,1.0,2026-12-25,open,,,,,,0,
 234,COST,buy,1006.0003,1.0,2026-12-19,cancelled,,,,inte fylld inom 5 dagar,,0,
 233,ACN,buy,230.448,8.0,2026-12-11,filled,2026-12-15,230.448,1.95,,136,0,
