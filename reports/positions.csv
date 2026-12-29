@@ -1,4 +1,5 @@
 id,ticker,shares,entry_price,entry_date,target_price,commission_paid,status,exit_price,exit_date,exit_reason,realized_pnl,mae_pct,days_held,gap_pct
+138,KLAR.ST,2095.0,0.456,2026-12-29,0.4879,2.3883,open,,,,,,,1.21
 137,XMR.ST,39648.0,0.0241,2026-12-28,0.0258,2.388792,open,,,,,,,0.41
 136,UTG.ST,49.0,19.48,2026-12-28,20.8436,2.3863,open,,,,,,,1.95
 135,TERNOR.ST,24.0,39.78,2026-12-28,42.5646,2.3868,open,,,,,,,0.96
