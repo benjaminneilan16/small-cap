@@ -1,4 +1,5 @@
 id,ticker,shares,entry_price,entry_date,target_price,commission_paid,status,exit_price,exit_date,exit_reason,realized_pnl,mae_pct,days_held,gap_pct
+137,META,2.0,699.9456,2026-12-30,769.9402,2.0998368,open,,,,,,,0.11
 136,ACN,8.0,230.448,2026-12-15,253.4928,2.765376,open,,,,,-8.599768762231614,,1.95
 135,PANW,4.0,437.6352,2026-12-11,481.3987,5.5142033999999995,closed,481.3987,2026-12-18,MAL NATT,169.5397966000001,-3.9176944097789663,7,1.17
 134,TXN,7.0,273.8088,2026-12-10,301.1897,2.8749924,open,,,,,-5.507050545370307,,1.57
