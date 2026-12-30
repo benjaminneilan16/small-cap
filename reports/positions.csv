@@ -1,4 +1,7 @@
 id,ticker,shares,entry_price,entry_date,target_price,commission_paid,status,exit_price,exit_date,exit_reason,realized_pnl,mae_pct,days_held,gap_pct
+141,VUXEN.ST,30.0,31.556,2026-12-30,33.7649,2.3667000000000002,open,,,,,,,0.49
+140,VETT.ST,276.0,3.45,2026-12-30,3.6915,2.3805,open,,,,,,,1.45
+139,ARCT.ST,159.0,5.9875,2026-12-30,6.4066,2.38003125,open,,,,,,,0.29
 138,KLAR.ST,2095.0,0.456,2026-12-29,0.4879,2.3883,open,,,,,,,1.21
 137,XMR.ST,39648.0,0.0241,2026-12-28,0.0258,2.388792,open,,,,,,,0.41
 136,UTG.ST,49.0,19.48,2026-12-28,20.8436,2.3863,open,,,,,,,1.95
