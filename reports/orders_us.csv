@@ -1,4 +1,5 @@
 id,ticker,side,limit_price,shares,placed_date,status,filled_date,fill_price,gap_pct,cancel_reason,position_id,adjustments_count,original_limit_price
+239,PANW,buy,480.1056,4.0,2026-12-30,open,,,,,,0,
 238,LLY,buy,1292.3904,1.0,2026-12-29,open,,,,,,0,
 237,META,buy,699.9456,2.0,2026-12-29,open,,,,,,0,
 236,AMD,buy,461.856,4.0,2026-12-26,open,,,,,,0,

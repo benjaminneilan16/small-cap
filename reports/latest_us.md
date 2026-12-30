@@ -1,6 +1,6 @@
 # Småbolagsrapport — USA Blue chips
 
-*Genererad 2026-12-29 03:26 UTC*
+*Genererad 2026-12-30 01:45 UTC*
 
 ## Portfölj
 
@@ -12,16 +12,15 @@
 | Exponering | 54 % (tak 60 %) |
 | Kapital i vila | 46 % |
 | Öppna positioner | 15 |
-| Referens: äga alla bolag lika mycket | -0.33 % |
+| Referens: äga alla bolag lika mycket | -0.35 % |
 
 ## Dagens händelser
 
-**2 nya köpordrar lagda**
+**1 nya köpordrar lagda**
 
 | Bolag | Limitpris | Antal |
 |---|---|---|
-| META | 699.95 | 2 |
-| LLY | 1292.39 | 1 |
+| PANW | 480.11 | 4 |
 
 ## Resultat hittills
 
@@ -54,10 +53,10 @@
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
 | ACN | 5.69 | 3.5 % | 0.044 | 1,110,742,180 $ | 227.42 | |
-| AMD | 5.47 | 4.7 % | 0.093 | 11,773,659,855 $ | 484.13 | |
 | TSLA | 5.43 | 3.3 % | 0.056 | 18,830,059,164 $ | 385.83 | |
 | TXN | 5.42 | 3.1 % | 0.029 | 1,793,013,411 $ | 295.19 | |
-| META | 5.24 | 2.7 % | 0.004 | 9,580,446,533 $ | 729.11 | |
+| AMD | 5.37 | 4.7 % | 0.111 | 11,773,659,855 $ | 477.15 | |
+| META | 5.21 | 2.7 % | 0.008 | 9,580,446,533 $ | 721.70 | |
 | PANW | 5.16 | 4.2 % | 0.147 | 1,932,894,534 $ | 500.11 | |
 | AVGO | 5.16 | 3.2 % | 0.097 | 8,479,983,340 $ | 404.12 | |
 | ELV | 5.06 | 2.6 % | 0.022 | 525,986,371 $ | 390.14 | |
