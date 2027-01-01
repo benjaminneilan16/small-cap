@@ -1,6 +1,6 @@
 # Småbolagsrapport — Sverige
 
-*Genererad 2026-12-31 23:09 UTC*
+*Genererad 2027-01-01 23:15 UTC*
 
 ## Portfölj
 
@@ -12,19 +12,13 @@
 | Exponering | 32 % (tak 30 %) |
 | Kapital i vila | 68 % |
 | Öppna positioner | 16 |
-| Referens: äga alla bolag lika mycket | -13.51 % |
+| Referens: äga alla bolag lika mycket | -13.74 % |
 
 > ⚠️ Exponeringen (32 %) ligger nära taket (30 %). Få eller inga nya ordrar läggs förrän positioner stängs och frigör kapital.
 
 ## Dagens händelser
 
-**Stängda positioner**
-
-| Bolag | Anledning | Resultat | Dagar | Max motgång |
-|---|---|---|---|---|
-| CFISH.ST | MAL NATT | +62 kr | 2 | -12.2 % |
-| FERRO.ST | MAL NATT | +62 kr | 2 | -0.8 % |
-| KLAR.ST | MAL NATT | +62 kr | 1 | -3.4 % |
+Inget hände. Det är normalt — de flesta ordrar ligger och väntar.
 
 ## Resultat hittills
 
@@ -52,7 +46,7 @@
 
 ## Screener
 
-63 av 296 bolag passar kriterierna.
+62 av 299 bolag passar kriterierna.
 
 | Bolag | Poäng | Dagligt spann | Eff. ratio | Omsättning | Kurs | |
 |---|---|---|---|---|---|---|
@@ -61,7 +55,6 @@
 | INIT.ST | 5.23 | 7.0 % | 0.015 | 216,441 kr | 2.05 | |
 | AIRA.ST | 5.16 | 8.8 % | 0.115 | 310,327 kr | 4.68 | |
 | DMXSE-SDB.ST | 5.15 | 9.1 % | 0.128 | 373,210 kr | 1.82 | |
-| GSKR-SDB.ST | 5.02 | 9.3 % | 0.147 | 111,845 kr | 15.00 | |
 | CLS-B.ST | 4.98 | 6.1 % | 0.01 | 156,909 kr | 1.76 | |
 | BIOVIC-B.ST | 4.94 | 8.2 % | 0.119 | 116,125 kr | 0.35 | |
 | NEXAM.ST | 4.94 | 6.0 % | 0.007 | 158,973 kr | 2.45 | |
@@ -76,19 +69,20 @@
 | DICOT.ST | 4.47 | 6.2 % | 0.092 | 1,896,976 kr | 0.20 | |
 | ENZY.ST | 4.44 | 6.0 % | 0.087 | 146,500 kr | 2.20 | |
 | ALZCUR.ST | 4.37 | 5.9 % | 0.091 | 719,121 kr | 6.24 | |
+| ONCOZ.ST | 4.34 | 6.9 % | 0.146 | 119,421 kr | 2.42 | |
 
 ### Varningar
 
 - **XMR.ST**: Tunn omsattning (114,475 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **INIT.ST**: Tunn omsattning (216,441 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **DMXSE-SDB.ST**: Aktien ar ner 80% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar.
-- **GSKR-SDB.ST**: Tunn omsattning (111,845 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **CLS-B.ST**: Aktien ar ner 74% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (156,909 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **BIOVIC-B.ST**: Tunn omsattning (116,125 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **NEXAM.ST**: Tunn omsattning (158,973 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **CFISH.ST**: Aktien ar ner 57% over perioden. Lag efficiency ratio kan bero pa att den faller i etapper snarare an oscillerar. Tunn omsattning (199,703 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **ARCT.ST**: Tunn omsattning (293,995 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 - **ENVAR.ST**: Tunn omsattning (143,364 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
+- **BIOEX.ST**: Tunn omsattning (154,822 kr/dag) -- risk att bli fylld just nar nagon saljer av ett skal du inte kanner till.
 
 ### 📊 Volymspikar (möjlig nyhetshändelse)
 

@@ -1,6 +1,6 @@
 {
   "market": "se",
-  "generated_at": "2027-01-01 15:46 UTC",
+  "generated_at": "2027-01-01 23:15 UTC",
   "total_value": 48588.55,
   "cash": 32977.56,
   "market_value": 15610.99,
@@ -11,5 +11,5 @@
   "idle_capital_pct": 67.9,
   "open_positions": 16,
   "currency": "kr",
-  "benchmark_pct": -13.51
+  "benchmark_pct": -13.74
 }
